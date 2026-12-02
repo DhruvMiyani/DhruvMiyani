@@ -5,8 +5,6 @@ First Hire @ trifetch.ai
 - 👯 I’m looking to judge AI Hacks
 - 💬 Ask me about   Traditional Machine Learning  
 - 📫 How to reach me:     dhruvmiyani26@gmail.com
-- 😄 Pronouns:  he/him 
-- ⚡ Fun fact: I earned my undergraduate CS degree in 3 years and a Master's in AI by the age of 22.
 -  👨‍💻 [https://dhruvmiyani.framer.ai/](https://dhruvmiyani.framer.ai/)
 
 ###
