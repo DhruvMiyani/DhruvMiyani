@@ -1,4 +1,4 @@
-## HellooooooOOOOOOO ,Im Dhruv Miyani 👋
+## HellOOOOOOO ,Im Dhruv Miyani 👋
 
 First Hire @ trifetch.ai
 - 🏆 Hacks: AI fintech hack-NYC UBS, OpenAI GPT 5, OpenAI NYC @ 4th , Meta LLama NYC , UC Berkeley AI , Google Cloud Run NYC - Top 6
